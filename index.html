@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>mohamed reda mohamed | Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <img src="./assets/uni-logo.png" alt="University Logo" class="brand__logo">
+        <span class="brand__text" data-i18n="portfolio">Portfolio</span>
+      </a>
+       
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" data-i18n="about_title">About</a>
+        <a href="#skills" data-i18n="skills_title">Skills</a>
+        <a href="#projects" data-i18n="projects_title">Projects</a>
+        <a href="#contact" data-i18n="contact_title">Contact</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <button id="themeToggle" class="btn btn--ghost" type="button" aria-label="Toggle dark mode">
+          🌙
+        </button>
+        <button id="langToggle" class="btn btn--ghost" type="button" aria-label="Switch language">
+          AR
+        </button>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="mobileMenu" hidden>
+      <div class="container mobileMenu__inner">
+        <a href="#about" class="mobileLink" data-i18n="about_title">About</a>
+        <a href="#skills" class="mobileLink" data-i18n="skills_title">Skills</a>
+        <a href="#projects" class="mobileLink" data-i18n="projects_title">Projects</a>
+        <a href="#contact" class="mobileLink" data-i18n="contact_title">Contact</a>
+        <div class="mobileMenu__actions">
+          <button id="themeToggleMobile" class="btn btn--ghost" type="button">🌙</button>
+          <button id="langToggleMobile" class="btn btn--ghost" type="button">AR</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="container hero__grid">
+        
+
+        <div class="hero__content">
+          <p class="pill" data-i18n="hero_pill">Student Specializing in Industrial and Energy Systems</p>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero_hi">Hi, I'm</span>
+            <span class="hero__name" data-i18n="hero_name">mohamed reda mohamed</span>
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero_subtitle">
+           I work on practical maritime engineering projects in ship maintenance and marine operations.This portfolio highlights my technical skills and hands-on experience.
+
+          <div class="hero__cta">
+            <a class="btn" href="#projects" data-i18n="hero_btn_projects">View Projects</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero_btn_contact">Contact Me</a>
+          </div>
+
+          <div class="hero__meta">
+            <span class="metaItem">📍 <span data-i18n="hero_location">Al Sharqia Egypt</span></span>
+            <span class="metaItem">🎓 <span data-i18n="hero_degree">East Port Said University of Technology</span></span>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">
+              <!-- Replace with your photo: assets/profile.jpg -->
+              <img src="./assets/IMG-20231023-WA0276.jpg" alt="" />
+            </div>
+            <div class="profile__info">
+              <h2 class="profile__name" data-i18n="hero_name">Mohamed reda mohamed</h2>
+              <p class="profile__role" data-i18n="profile_role">marin Engnieer</p>
+              <div class="profile__links">
+                <a href="https://www.facebook.com/share/1JE8yARcxi/" target="_blank" rel="noopener">Facebook</a>
+                <a href="https://www.linkedin.com/in/mohamed-reda-754822336/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="redahmohammed082@gmail.com">Email</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat__num">3</div>
+              <div class="stat__label" data-i18n="stat_projects">Projects</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">2</div>
+              <div class="stat__label" data-i18n="stat_certificates">Certificates</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">1</div>
+              <div class="stat__label" data-i18n="stat_internships">Internships</div>
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="about_title">About Me</h2>
+          <p class="muted" data-i18n="about_subtitle"></p>
+        </div>
+
+        <div class="card">
+          <p data-i18n="about_text">
+            I’m a student in Industrial and Energy Technology, interested in practical engineering applications and real-world industrial systems. I enjoy working on technical projects, learning new technologies, and applying theoretical knowledge in hands-on environments.
+          </p>
+
+          <div class="grid2">
+            <div>
+              <h3 class="h3" data-i18n="about_highlights">Highlights</h3>
+              <ul class="list">
+                <li data-i18n="hl1">Participated in practical training in ship operation and maintenance</li>
+                <li data-i18n="hl2">Familiar with marine engines and onboard systems</li>
+                <li data-i18n="hl3">Committed to safety procedures and teamwork in marine environments</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="h3" data-i18n="about_education">Education</h3>
+              <ul class="list">
+                <li><strong data-i18n="edu1">East Port Said University of Technology</strong> — <span data-i18n="edu1b">Ship Operation and Maintenance Program</span></li>
+                <li data-i18n="edu2">Expected Graduation: 2026</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="skills_title">Skills</h2>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Welding Expertise</span>
+          <span class="chip">Applied Mechanics</span>
+          <span class="chip">Occupational Safety</span>
+          <span class="chip">Engine Systems</span>
+          <span class="chip">Marine Engine</span>
+          <span class="chip">Information Technology</span>
+        </div>
+
+        <div class="grid3">
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_tech">Technical</h3>
+            <ul class="list">
+              <li>Skilled in welding and metal fabrication</li>
+              <li>Basic knowledge of thermodynamics and ship systems </li>
+              <li>Strong adherence to safety standards and procedures </li>
+              <li>Practical problem-solving skills onboard ships</li>
+              
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_tools">Tools</h3>
+            <ul class="list">
+              <li>Autocad</li>
+              <li>Microsoft Office</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="h3" data-i18n="skills_soft">Soft Skills</h3>
+            <ul class="list">
+              <li data-i18n="soft1">Communication</li>
+              <li data-i18n="soft2">Problem-solving</li>
+              <li data-i18n="soft3">Time management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="projects_title">Projects</h2>
+        </div>
+
+        <div class="grid2">
+          <!-- Project Card -->
+          <article class="project card">
+            <div class="project__thumb">
+              <img src="./assets/محمد ظظظظ.jpg" alt="Project screenshot placeholder" />
+            </div>
+            <h3 class="h3">Occupational Safety and Health Standards using OSHA System in Ship Manufacturing Field</h3>
+            <p class="muted" data-i18n="p1_desc">A Graduation project focused on occupational safety and health, ensuring compliance with OSHA standards in marine environments.</p>
+            <div class="project__tags">
+              <span class="tag">Safety Standards</span><span class="tag">Risk Assessment</span>
+            </div>
+            
+          </article>
+
+          <article class="project card">
+            <div class="project__thumb">
+              <img src="./assets/llllllllllllllllll.JPG" alt="Project screenshot placeholder" />
+            </div>
+            <h3 class="h3">Propulse - X4</h3>
+            <p class="muted" data-i18n="p2_desc">A manually built prototype marine propulsion system using a 7.5 HP gasoline engine, transferring power to four propellers via gears and chains, designed for educational and research purposes..</p>
+            <div class="project__tags">
+              <span class="tag">Marine Systems</span><span class="tag">Maintenance</span>
+            </div>
+            
+          </article>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 data-i18n="contact_title">Contact</h2>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <h3 class="h3" data-i18n="contact_quick">Quick Links</h3>
+            <div class="contactLinks">
+              <a class="btn" href="redahmohammed082@gmail.com">Email</a>
+              <a class="btn btn--ghost" href="https://www.facebook.com/share/1JE8yARcxi/your-username" target="_blank" rel="noopener">Facebook</a>
+              <a class="btn btn--ghost" href="https://www.linkedin.com/in/mohamed-reda-754822336/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+
+          </div>
+
+          <form class="card form" id="contactForm">
+            <label>
+              <span data-i18n="form_name">Your name</span>
+              <input required name="name" type="text" placeholder="Name" />
+            </label>
+
+            <label>
+              <span data-i18n="form_email">Your email</span>
+              <input required name="email" type="email" placeholder="redahmoammed082@gmail.com" />
+            </label>
+
+            <label>
+              <span data-i18n="form_message">Message</span>
+              <textarea required name="message" rows="5" placeholder="Write your message..."></textarea>
+            </label>
+
+            <button class="btn" type="submit" data-i18n="form_send">Send</button>
+            
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>© <span id="year"></span> <span class="footerName">mohamed reda</span></span>
+        <a href="#home" class="toTop" data-i18n="back_to_top">Back to top ↑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
